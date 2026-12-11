@@ -37,7 +37,7 @@ One entry per tool: what it needs, where its ids come from, and what to know abo
 
 ## calculate_transfer
 - Inputs: `persons` (1-50), `departure` and `destination` (ids from `list_transfer_options`), all required.
-- Returns `modes`, each with `name`, `notes`, `amount`, `currency` (US dollars), `basis` (`per_group`) and `bookingUrl`. The amount is for the whole group, not per person.
+- Returns `modes`, each with `name`, `notes`, `amount`, `currency` (US dollars), `basis` (`per_group`) and a booking link. The amount is for the whole group, not per person.
 - An option marked `unavailable` has no price right now.
 
 ## list_trips
@@ -46,7 +46,7 @@ One entry per tool: what it needs, where its ids come from, and what to know abo
 
 ## get_trip
 - Inputs: `handle` from `list_trips` (required).
-- Returns one itinerary: `title`, `intro`, `url` and `config`, where `config.resources` are the days and `config.events` the steps (`text`, `resource` = day id). Dates inside `events` are placeholders.
+- Returns one itinerary: `title`, `intro`, the page link and `config`, where `config.resources` are the days and `config.events` the steps (`text`, `resource` = day id). Dates inside `events` are placeholders.
 
 ## list_broadway_shows
 - Inputs: `query` (optional show name filter), `limit`, `offset`.
@@ -84,4 +84,4 @@ One entry per tool: what it needs, where its ids come from, and what to know abo
 
 ## send_feedback
 - Inputs: `looking_for` (1-200 characters), `found` (`yes`, `partly` or `no`), `note` (1-500 characters), all required; `page_or_tool` (optional, up to 200 characters). It takes no `country`.
-- The one tool that writes: it stores a single short note. See the rule in `SKILL.md`. Never include names, emails, phone numbers or other personal details.
+- The one tool that writes: it stores a single short note. See the send-feedback skill. Never include names, emails, phone numbers or other personal details.

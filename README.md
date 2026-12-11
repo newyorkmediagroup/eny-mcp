@@ -58,27 +58,17 @@ Examples for a first or second visit to New York. The connector answers from the
 
 ## What it does not do
 
-Nothing is booked, bought or paid for through the connector. The walking routes are a paid product of the Eric's New York app: Claude can name a route and point you to the app, but the route itself is only in the app. The one thing the connector writes is a short feedback note, and only when you ask Claude to send one. Claude gives you the link to the page on our site where you can check today's price and book. No account, key or sign-in is needed.
+Nothing is booked, bought or paid for through the connector. The walking routes are a paid product of the Eric's New York app: Claude can name a route and point you to the app, but the route itself is only in the app. The one thing the connector writes is a short feedback note, and only when you ask Claude to send one. Claude gives you the link to the page on our site where you can check today's price and book. No account or sign-in is needed.
 
-## Install
+## Connect
 
-The connector is a remote server at `https://ericsnewyork.com/mcp` (streamable HTTP, POST only). It needs no sign-in, and nothing is installed or run locally.
+The connector is a remote server at `https://ericsnewyork.com/mcp` (streamable HTTP). It needs no sign-in, and nothing runs on your computer.
 
-| Client | How to add it |
-| --- | --- |
-| Claude (web and desktop) | Open the [prefilled link](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Eric%27s%20New%20York&connectorUrl=https%3A%2F%2Fericsnewyork.com%2Fmcp), or go to Customize > Connectors > Add custom connector and enter `https://ericsnewyork.com/mcp`. Directory listing coming soon. |
-| Claude Code (plugin) | `claude plugin install erics-new-york-mcp --marketplace newyorkmediagroup/eny-mcp`. One step; this also installs the skills. |
-| Claude Code (connector only) | `claude mcp add --transport http erics-new-york https://ericsnewyork.com/mcp` |
-| ChatGPT | Directory listing coming soon. Meanwhile, OpenAI documents custom MCP servers at chatgpt.com/plugins (plus button, Add custom MCP server, public HTTPS endpoint). OpenAI's help page states that custom MCP server connections are available for ChatGPT Business and Enterprise/Edu customers on ChatGPT web, and that account and workspace policies apply. See [OpenAI's help article](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt). |
-| Any other app | Add `https://ericsnewyork.com/mcp` as a remote MCP server (HTTP). Steps for other apps are on the [connect page](https://ericsnewyork.com/connect/). |
+- Claude (web and desktop): go to Customize > Connectors > Add custom connector and enter `https://ericsnewyork.com/mcp`.
+- Claude Code: add this repository as a plugin marketplace, then add the `erics-new-york-mcp` plugin. This also adds the skills.
+- Other apps: add `https://ericsnewyork.com/mcp` as a remote server. Steps per app are on the connect page: https://ericsnewyork.com/connect/
 
 To check it works, ask the assistant to call `site_info`. It should return the site name and domain.
-
-Files in this repository:
-
-- `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: the Claude Code plugin and its marketplace.
-- `.mcp.json`: the connector entry the plugin loads.
-- `llms-install.md`: install steps written for an AI agent.
 
 ## Your data
 

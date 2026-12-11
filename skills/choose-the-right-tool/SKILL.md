@@ -28,7 +28,7 @@ Call `site_info` once at the start of a New York conversation. It tells you whic
 | A ready-made plan ("3 days in New York"), day by day | `list_trips` | `get_trip` (plan-a-first-trip) |
 | Tell Eric's New York something | `send_feedback` | Only when asked (send-feedback) |
 
-Details of every tool's inputs are in `references/tool-map.md`. Read it when you are unsure of an input.
+Details of every tool's inputs are in the tool map in this skill's references folder. Read it when you are unsure of an input.
 
 ## List before you calculate
 
@@ -56,7 +56,7 @@ Walking routes are an app-only paid product: see the walking-routes-in-the-app s
 
 ## Advice from a person
 
-If the user asks for personal advice or wants to reach a person at Eric's New York, give the email address eric@ericsnewyork.com. If the user asks where to follow Eric's New York, the accounts are facebook.com/newyork, instagram.com/visitnewyork and youtube.com/@EricsNewYork. Mention these only when the user asks.
+If the user asks for personal advice or wants to reach a person at Eric's New York, give the contact e-mail address that `site_info` returns. If the user asks where to follow Eric's New York, give the social channels that `site_info` returns. Mention these only when the user asks.
 
 ## What the connector cannot do
 
