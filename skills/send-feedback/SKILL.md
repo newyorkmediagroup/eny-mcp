@@ -10,7 +10,7 @@ description: Use when the traveller asks you to tell Eric's New York something, 
 ## Steps
 
 1. Take what the traveller wants sent. Ask only if the note is unclear.
-2. Call it once, with `looking_for` (1-200 characters), `found` (`yes`, `partly` or `no`), `note` (1-500 characters) and, when known, `page_or_tool` (a page title or tool name).
+2. Call it once, with `looking_for` (1-200 characters), `found` (`yes`, `partly` or `no`), `note` (1-500 characters) and, when known, `page_or_tool` (the page or tool it concerns).
 3. Send no names, email addresses, phone numbers or other personal details, even if the traveller included them: leave them out.
 4. When the result says `received` is true, tell the traveller that a note was sent. Do not promise a reply.
 5. If the call fails, say the note was not sent. Do not retry in a loop.
